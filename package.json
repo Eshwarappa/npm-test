@@ -1,0 +1,22 @@
+{
+  "name": "temp-converter",
+  "version": "0.0.1",
+  "description": "To practice npm packages",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Eshwarappa/npm-test.git"
+  },
+  "keywords": [
+    "test"
+  ],
+  "author": "Eshwar",
+  "license": " Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/Eshwarappa/npm-test/issues"
+  },
+  "homepage": "https://github.com/Eshwarappa/npm-test#readme"
+}
